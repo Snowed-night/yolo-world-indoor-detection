@@ -103,8 +103,9 @@ venv.bak/
 
 # mypy
 .mypy_cache/
-# data/
-# data
+data/*
+!data/texts/
+!data/texts/**
 .vscode
 .idea
 .DS_Store
@@ -115,7 +116,11 @@ venv.bak/
 *.log.json
 docs/modelzoo_statistics.md
 mmdet/.mim
-work_dirs
+work_dirs/
+weights/
+outputs/
+result/
+results/
 
 # Pytorch
 *.pth
@@ -124,4 +129,3 @@ work_dirs
 
 # venus
 venus_run.sh
-

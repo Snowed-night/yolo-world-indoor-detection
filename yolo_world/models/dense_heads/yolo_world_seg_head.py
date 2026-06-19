@@ -319,6 +319,7 @@ class YOLOWorldSegHead(YOLOv5InsHead):
     def predict(self,
                 img_feats: Tuple[Tensor],
                 txt_feats: Tensor,
+                txt_masks: Tensor,
                 batch_data_samples: SampleList,
                 rescale: bool = False) -> InstanceList:
         """Perform forward propagation of the detection head and predict
